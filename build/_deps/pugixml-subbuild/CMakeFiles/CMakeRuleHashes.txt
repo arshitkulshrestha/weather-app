@@ -1,0 +1,11 @@
+# Hashes of file build rules.
+cd774ef51b045bed496bbb34116917eb CMakeFiles/pugixml-populate
+bb1fcb45c4e93a4cf25f1479fcf4c90a CMakeFiles/pugixml-populate-complete
+a60533a945eb081ba4b18baa6624224e pugixml-populate-prefix/src/pugixml-populate-stamp/pugixml-populate-build
+b9249cc0ec20a04eef9b95e3aa84fb3d pugixml-populate-prefix/src/pugixml-populate-stamp/pugixml-populate-configure
+335aff6b1e196623ee446af8a4350198 pugixml-populate-prefix/src/pugixml-populate-stamp/pugixml-populate-download
+608d00847435126a547c09f248b23a4b pugixml-populate-prefix/src/pugixml-populate-stamp/pugixml-populate-install
+4f98e8a6e2bc552677d4dbdba440128e pugixml-populate-prefix/src/pugixml-populate-stamp/pugixml-populate-mkdir
+947fd5a02edb773ccac5ed033234a97b pugixml-populate-prefix/src/pugixml-populate-stamp/pugixml-populate-patch
+d75587734401e3a89ee477556d4fa6b9 pugixml-populate-prefix/src/pugixml-populate-stamp/pugixml-populate-test
+de57baa13aa3a6ec1d13cc46287263a4 pugixml-populate-prefix/src/pugixml-populate-stamp/pugixml-populate-update

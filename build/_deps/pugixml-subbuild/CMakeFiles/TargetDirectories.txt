@@ -1,0 +1,3 @@
+/Users/arshitkulshrestha/Documents/dsa/MyWeatherApp/build/_deps/pugixml-subbuild/CMakeFiles/pugixml-populate.dir
+/Users/arshitkulshrestha/Documents/dsa/MyWeatherApp/build/_deps/pugixml-subbuild/CMakeFiles/edit_cache.dir
+/Users/arshitkulshrestha/Documents/dsa/MyWeatherApp/build/_deps/pugixml-subbuild/CMakeFiles/rebuild_cache.dir
